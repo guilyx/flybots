@@ -15,8 +15,9 @@
     "vitepress": "^1.6.0",
     "vue": "^3.5.46"
   },
-  "//overrides": "esbuild is forced ahead of what VitePress 1.6.4 resolves (0.21.x), which clears the dev-server advisory in that range. The build is verified against it. Drop this once VitePress 2 ships a stable release and brings its own vite 7 / esbuild 0.25 tree.",
+  "//overrides": "esbuild and vite are forced ahead of what VitePress 1.6.4 resolves. esbuild ^0.25 clears the dev-server advisory in 0.21.x. vite ^6.4.6 clears GHSA-4w7w-66w2-5vf9 (critical, vite <=6.4.5), which VitePress 1.6.4's vite 5 range cannot reach; VitePress 1.6.4 builds and serves on vite 6. Drop both once VitePress 2 ships a stable release and brings its own vite 7 / esbuild 0.25 tree.",
   "overrides": {
-    "esbuild": "^0.25.12"
+    "esbuild": "^0.25.12",
+    "vite": "^6.4.6"
   }
 }
