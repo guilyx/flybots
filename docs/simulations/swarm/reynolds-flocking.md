@@ -22,6 +22,12 @@ $$
 a_i \mathrel{+}= w_m\left(v^{\text{cruise}} - v_i\right)
 $$
 
+## See It Move
+
+The three rules in 2D. Turn each one off to see what it was contributing.
+
+<FlockingConcept />
+
 ## Practical Notes
 
 - Perception radius and separation radius define local interaction topology.

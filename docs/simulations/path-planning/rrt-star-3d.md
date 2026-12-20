@@ -16,6 +16,12 @@ At each iteration:
 
 As iterations grow, solution cost converges toward optimal.
 
+## See It Move
+
+The tree growing in 2D, with RRT* rewiring switchable so you can compare it with plain RRT.
+
+<RrtConcept />
+
 ## Practical Notes
 
 - Goal bias improves convergence speed.

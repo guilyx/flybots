@@ -298,6 +298,12 @@ keep the headings:
 7. **Evidence** — the GIF.
 8. **References** and **related algorithms**.
 
+If one mechanism carries the algorithm (a gain, a gain schedule, a search
+order), consider an animated explainer for it: a "See It Move" section
+after the formulation, as the PID, EKF, A*, RRT*, pure pursuit and
+flocking pages have. [Write an explainer](/concepts/#write-an-explainer)
+shows how; it is optional, and a good GIF is often enough.
+
 Then link the page from its chapter's `index.md` and add it to the
 `/simulations/` sidebar in `docs/.vitepress/config.ts`. Preview with:
 

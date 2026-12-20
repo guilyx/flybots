@@ -20,6 +20,12 @@ $$
 L = L_0\left(1 + 0.15\,\lVert v \rVert\right)
 $$
 
+## See It Move
+
+Pure pursuit in the plane: one lookahead distance, and the arc it steers onto. Try a short and a long lookahead on the tight lobes.
+
+<PurePursuitConcept />
+
 ## Making Progress Monotone
 
 The subtle part is not finding the carrot — it is deciding which segment

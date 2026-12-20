@@ -66,6 +66,7 @@ export default defineConfig({
     nav: [
       { text: 'Guide', link: '/guide/getting-started', activeMatch: '/guide/' },
       { text: 'Vehicles', link: '/vehicles/', activeMatch: '/vehicles/' },
+      { text: 'Concepts', link: '/concepts/', activeMatch: '/concepts/' },
       { text: 'Learning', link: '/learning/', activeMatch: '/learning/' },
       { text: 'Atlas', link: '/simulations/', activeMatch: '/simulations/' },
       {
@@ -136,6 +137,22 @@ export default defineConfig({
             { text: 'Airframe presets', link: '/vehicles/presets' },
             { text: 'Autopilots', link: '/vehicles/autopilots' },
             { text: 'Mission navigation', link: '/vehicles/mission-navigation' },
+          ],
+        },
+      ],
+
+      '/concepts/': [
+        {
+          text: 'Concepts',
+          items: [
+            { text: 'All explainers', link: '/concepts/' },
+            { text: 'Feedback control: PID', link: '/concepts/#feedback-control-pid' },
+            { text: 'Estimation: Kalman filter', link: '/concepts/#estimation-the-kalman-filter' },
+            { text: 'Graph search: A*', link: '/concepts/#graph-search-dijkstra-a-greedy' },
+            { text: 'Sampling: RRT and RRT*', link: '/concepts/#sampling-rrt-and-rrt' },
+            { text: 'Path following: pure pursuit', link: '/concepts/#path-following-pure-pursuit' },
+            { text: 'Swarms: flocking', link: '/concepts/#swarms-flocking' },
+            { text: 'Write an explainer', link: '/concepts/#write-an-explainer' },
           ],
         },
       ],

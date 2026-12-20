@@ -22,6 +22,12 @@ $$
 
 The command is mapped to attitude and thrust for the inner loop.
 
+## See It Move
+
+Drag the gains and watch which term does the work. This is the vertical axis of the outer loop above, with a payload the controller does not know about.
+
+<PidConcept />
+
 ## Algorithm Procedure
 
 1. Compute position and velocity errors from state estimate.
