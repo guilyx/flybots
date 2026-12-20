@@ -25,6 +25,12 @@ $$
 K_k = P_{k|k-1}H_k^\top(H_kP_{k|k-1}H_k^\top + R_k)^{-1}
 $$
 
+## See It Move
+
+The EKF runs this predict-and-correct cycle on the full aircraft state, with a linearised model and matrices where this uses numbers. Here it is in one dimension, slowed down so each phase is visible.
+
+<KalmanConcept />
+
 ## Algorithm Procedure
 
 1. Predict state with nonlinear process model `f`.

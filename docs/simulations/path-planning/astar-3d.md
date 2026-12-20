@@ -15,6 +15,12 @@ $$
 
 with path cost `g` and heuristic `h` to goal (typically Euclidean distance in 3D).
 
+## See It Move
+
+The same search on a 2D grid, one expansion at a time. Move the heuristic weight to turn it into Dijkstra or greedy search.
+
+<AStarConcept />
+
 ## Practical Notes
 
 - Heuristic admissibility preserves optimality guarantees.
